@@ -4,6 +4,9 @@
   Every parameter is optional:
     type="journal"      only papers whose "type" matches (see _data/paper_types.yml)
     tag="ethics"        only papers whose "tags" list contains this tag
+    tags="ethics,deception"
+                        only papers with ANY of these tags (comma-separated)
+    match="all"         with tags=..., require EVERY listed tag instead of any
     year="2024"         only papers from this year
     venue="CHI"         only papers whose "venue" matches exactly
     limit=5             at most this many papers (newest first)
@@ -14,11 +17,31 @@
   Examples:
     include publist.html filters=true
     include publist.html tag="ethics" years=false
+    include publist.html tags="ethics,deception"
+    include publist.html tags="ethics,deception" match="all"
     include publist.html limit=5 years=false
 {%- endcomment -%}
 {%- assign papers = site.data.papers -%}
 {%- if include.type -%}{%- assign papers = papers | where: "type", include.type -%}{%- endif -%}
-{%- if include.tag -%}{%- assign papers = papers | where: "tags", include.tag -%}{%- endif -%}
+{%- assign tag_query = include.tags | default: include.tag -%}
+{%- if tag_query -%}
+  {%- comment -%} Keep papers matching any listed tag (or every tag, with match="all"), in their original order. {%- endcomment -%}
+  {%- assign wanted = tag_query | split: "," -%}
+  {%- assign selected = "" | split: "" -%}
+  {%- for p in papers -%}
+    {%- assign hits = 0 -%}
+    {%- for t in wanted -%}
+      {%- assign tt = t | strip -%}
+      {%- if p.tags contains tt -%}{%- assign hits = hits | plus: 1 -%}{%- endif -%}
+    {%- endfor -%}
+    {%- if include.match == "all" -%}
+      {%- if hits == wanted.size -%}{%- assign selected = selected | push: p -%}{%- endif -%}
+    {%- elsif hits > 0 -%}
+      {%- assign selected = selected | push: p -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign papers = selected -%}
+{%- endif -%}
 {%- if include.year -%}{%- assign papers = papers | where: "year", include.year -%}{%- endif -%}
 {%- if include.venue -%}{%- assign papers = papers | where: "venue", include.venue -%}{%- endif -%}
 {%- comment -%} Papers are grouped by year, newest first; within a year they keep their order in papers.json. {%- endcomment -%}

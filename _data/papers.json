@@ -665,7 +665,7 @@
     "venue": "IEEE VIS",
     "year": 2018,
     "type": "conference",
-    "tags": ["trust"],
+    "tags": ["trust","visual statistics"],
     "url": "https://github.com/AlgebraicVis/SanityCheck",
     "pdf": "https://github.com/AlgebraicVis/SanityCheck/blob/master/InfoVis/preprint.pdf",
     "image": "images/sanitycheck.png"

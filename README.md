@@ -53,11 +53,13 @@ The output looks like: **Title** (PDF icon) / authors / `Venue Year (status)`.
 ```liquid
 {% include publist.html filters=true %}              <!-- everything, with search + topic buttons -->
 {% include publist.html tag="ethics" years=false %}  <!-- only papers tagged "ethics" -->
+{% include publist.html tags="ethics,deception" %}   <!-- tagged ethics OR deception -->
+{% include publist.html tags="ethics,deception" match="all" %}  <!-- tagged ethics AND deception -->
 {% include publist.html type="journal" %}            <!-- only journal papers -->
 {% include publist.html limit=5 years=false %}       <!-- five most recent -->
 ```
 
-Parameters (all optional): `type`, `tag`, `year`, `venue`, `limit`, `years=false` (no year headings), `filters=true` (search box and topic buttons), `types=true` (also show paper-type buttons; off by default).
+Parameters (all optional): `type`, `tag`, `tags` (comma-separated; any match), `match="all"` (require every tag), `year`, `venue`, `limit`, `years=false` (no year headings), `filters=true` (search box and topic buttons), `types=true` (also show paper-type buttons; off by default).
 
 Topic buttons appear automatically once papers have `tags`. With `types=true`, type buttons are added, built from `paper_types.yml`. Filters are reflected in the URL, so a filtered view can be linked, for example `publications.html?tag=ethics&q=uncertainty`.
 
