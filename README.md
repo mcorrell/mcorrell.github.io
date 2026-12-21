@@ -2,8 +2,6 @@
 
 Currently running at [https://correll.io/](https://correll.io/)
 
-A [Jekyll](https://jekyllrb.com/) site that GitHub Pages builds automatically; no PHP and no build step on your side.
-
 ## Layout
 
 | Path | What it is |
