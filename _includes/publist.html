@@ -28,10 +28,10 @@
 <div class="pub-filters" data-pub-filters hidden>
   <input type="search" class="pub-search" placeholder="Search titles, authors, venues…" aria-label="Search publications" data-filter-search />
   <div class="pub-filter-row" role="group" aria-label="Filter by type">
-    <button type="button" class="active" data-filter="type" data-value="">All <span class="count">{{ papers | size }}</span></button>
+    <!---<button type="button" class="active" data-filter="type" data-value="">All <span class="count">{{ papers | size }}</span></button>
     {%- for t in site.data.paper_types -%}
     {%- assign n = papers | where: "type", t.id | size -%}
-    {%- if n > 0 %}
+    {%- if n > 0 %}--->
     <button type="button" data-filter="type" data-value="{{ t.id }}">{{ t.label }} <span class="count">{{ n }}</span></button>
     {%- endif -%}
     {%- endfor %}
