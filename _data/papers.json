@@ -1,0 +1,1126 @@
+[
+  {
+    "title": "Charting the Moral Universe: Capturing Virtues and Values of Data Visualization Practice",
+    "authors": [
+      "Chloe Hudson Prock",
+      "Enrico Bertini",
+      "Michael Correll"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2026,
+    "status": "to appear",
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2607.21732",
+    "pdf": "https://arxiv.org/abs/2607.21732",
+    "image": "images/ethics-3.png"
+  },
+  {
+    "title": "\"Trust Junk\" Leads to Unjustified Support for Highly Discriminatory Predictive Models",
+    "authors": [
+      "Michael Correll",
+      "Lucy Havens",
+      "Mahsan Nourani"
+    ],
+    "venue": "IEEE VIS Short Papers",
+    "year": 2026,
+    "status": "to appear",
+    "type": "short",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2607.14152",
+    "pdf": "https://arxiv.org/abs/2607.14152",
+    "image": "images/xai.png"
+  },
+  {
+    "title": "Should We Dangle a Carrot? The Effect of Performance-based Incentives in Visualization Experiments",
+    "authors": [
+      "Abhraneel Sarma",
+      "Matthew Kay",
+      "Sheng Long",
+      "Michael Correll",
+      "Alexander Lex"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2026,
+    "status": "to appear",
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2607.07463",
+    "pdf": "https://arxiv.org/abs/2607.07463",
+    "image": "images/incentives.png"
+  },
+  {
+    "title": "Seeing Through the Forecast Clutter: Communicating Forecast Distributions with Weighted Multiple Forecast Visualizations",
+    "authors": [
+      "Ruishi Zou",
+      "Siyi Wu",
+      "Racquel Fygenson",
+      "Dakuo Wang",
+      "Michael Correll",
+      "Lace Padilla"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2026,
+    "status": "to appear",
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2608.00433",
+    "pdf": "https://arxiv.org/abs/2608.00433",
+    "image": "images/mfv.png"
+  },
+  {
+    "title": "\"The Worst Weather In America\": Augmenting the Information Design of Extreme Cold Weather Forecasts",
+    "authors": [
+      "Michael Correll",
+      "Jay Broccolo",
+      "Drew Bush"
+    ],
+    "venue": "EuroVis Short Papers",
+    "year": 2026,
+    "type": "short",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2604.25818",
+    "pdf": "https://arxiv.org/abs/2604.25818",
+    "image": "images/mwo.png"
+  },
+  {
+    "title": "Visual Stenography: Feature Recreation and Preservation in Sketches of Noisy Line Charts",
+    "authors": [
+      "Rifat Ara Proma",
+      "Ghulam Jilani Quadri",
+      "Michael Correll",
+      "Paul Rosen"
+    ],
+    "venue": "TVCG",
+    "year": 2025,
+    "type": "journal",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2510.11927",
+    "pdf": "https://arxiv.org/abs/2510.11927",
+    "image": "images/steno.png"
+  },
+  {
+    "title": "A Priest, a Rabbi, and an Atheist Walk Into an Error Bar: Religious Meditations on Uncertainty Visualization",
+    "authors": [
+      "Michael Correll",
+      "Lane Harrison"
+    ],
+    "venue": "alt.VIS",
+    "year": 2025,
+    "type": "alt",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2509.08213",
+    "pdf": "https://arxiv.org/abs/2509.08213",
+    "image": "images/ekeziel.png"
+  },
+  {
+    "title": "An Autoethnography on Visualization Literacy: A Wicked Measurement Problem",
+    "authors": [
+      "Lily W. Ge",
+      "Anne-Flore Cabouat",
+      "Karen Bonilla",
+      "Yuan Cui",
+      "Yiren Ding",
+      "Noëlle Rakotondravony",
+      "Mackenzie Michael Creamer",
+      "Jasmine Tan Otto",
+      "Maryam Hedayati",
+      "Bum Chul Kwon",
+      "Angela Locoro",
+      "Lane Harrison",
+      "Petra Isenberg",
+      "Michael Correll",
+      "Matthew Kay"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2025,
+    "type": "conference",
+    "tags": [],
+    "url": "https://osf.io/preprints/osf/dfr4p_v2",
+    "pdf": "https://osf.io/preprints/osf/dfr4p_v2",
+    "image": "images/suitcase.png"
+  },
+  {
+    "title": "The Many Tendrils of the Octopus Map",
+    "authors": [
+      "Eduardo Puerta",
+      "Shani Spivak",
+      "Michael Correll"
+    ],
+    "venue": "CHI",
+    "year": 2025,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2501.14903",
+    "pdf": "https://arxiv.org/abs/2501.14903",
+    "image": "images/octopus.png"
+  },
+  {
+    "title": "From Dashboard Zoo to Census: A Case Study With Tableau Public",
+    "authors": [
+      "Arjun Srinivasan",
+      "Joanna Purich",
+      "Michael Correll",
+      "Leilani Battle",
+      "Vidya Setlur",
+      "Anamaria Crisan"
+    ],
+    "venue": "TVCG",
+    "year": 2024,
+    "type": "journal",
+    "tags": [],
+    "url": "https://ieeexplore.ieee.org/abstract/document/10745882",
+    "pdf": "https://ieeexplore.ieee.org/abstract/document/10745882",
+    "image": "images/census.png"
+  },
+  {
+    "title": "Complexity as Design Material",
+    "authors": [
+      "Florian Windhager",
+      "Alfie Abdul-Rahman",
+      "Mark-Jan Bludau",
+      "Nicole Hengesbach",
+      "Houda Lamqaddam",
+      "Isabel Meirelles",
+      "Bettina Speckmannn",
+      "Michael Correll"
+    ],
+    "venue": "BELIV",
+    "year": 2024,
+    "type": "workshop",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2409.07465",
+    "pdf": "https://arxiv.org/abs/2409.07465",
+    "image": "images/complexity.png"
+  },
+  {
+    "title": "Tasks and Telephone: Understanding Barriers to Inference due to Issues in Experiment Design",
+    "authors": [
+      "Abhraneel Sarma",
+      "Sheng Long",
+      "Michael Correll",
+      "Matthew Kay"
+    ],
+    "venue": "BELIV",
+    "year": 2024,
+    "type": "workshop",
+    "tags": [],
+    "url": "https://osf.io/preprints/osf/d849a?view_only=",
+    "pdf": "https://osf.io/preprints/osf/d849a?view_only=",
+    "image": "images/telephone.png"
+  },
+  {
+    "title": "The Data-Wink Ratio: Emoji Encoder for Generating Semantically-Resonant Unit Charts",
+    "authors": [
+      "Matthew Brehmer",
+      "Vidya Setlur",
+      "Zoe",
+      "Michael Correll"
+    ],
+    "venue": "Gen4DS",
+    "year": 2024,
+    "type": "workshop",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2408.13418v1",
+    "pdf": "https://arxiv.org/abs/2408.13418v1",
+    "image": "images/emoji.png"
+  },
+  {
+    "title": "Visual Stenography: Feature Recreation and Preservation in Sketches of Line Charts",
+    "authors": [
+      "Rifat Ara Proma",
+      "Ghulam Jilani Quadri",
+      "Michael Correll",
+      "Paul Rosen"
+    ],
+    "venue": "IEEE VIS Poster",
+    "year": 2024,
+    "type": "poster",
+    "tags": [],
+    "url": "https://ieeevis.org/year/2024/program/poster_v-vis-posters-1100.html",
+    "image": "images/steno.png"
+  },
+  {
+    "title": "Data Guards: Challenges and Solutions for Fostering Trust in Data",
+    "authors": [
+      "Nicole Sultanum",
+      "Dennis Bromley",
+      "Michael Correll"
+    ],
+    "venue": "IEEE VIS Short Papers",
+    "year": 2024,
+    "type": "short",
+    "tags": [],
+    "url": "https://arxiv.org/pdf/2407.14042",
+    "pdf": "https://arxiv.org/pdf/2407.14042",
+    "image": "images/dataguards.png"
+  },
+  {
+    "title": "Visualization Ethics: A Case Study Approach",
+    "authors": [
+      "Michael Correll",
+      "Leonardo Impett",
+      "Lauren Frederica Klein",
+      "Georgia Panagiotidous",
+      "Alfie Abdul-Rahman",
+      "Geoffrey Rockwell"
+    ],
+    "venue": "Digital Humanities",
+    "year": 2024,
+    "type": "conference",
+    "tags": [],
+    "url": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
+    "pdf": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
+    "image": "images/ethics-2.png"
+  },
+  {
+    "title": "When the Body Became Data: Historical Data Cultures and Anatomical Illustration",
+    "authors": [
+      "Michael Correll",
+      "Laura A. Garrison"
+    ],
+    "venue": "CHI",
+    "year": 2024,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/pdf/2402.05014.pdf",
+    "pdf": "https://arxiv.org/pdf/2402.05014.pdf",
+    "image": "images/anatomy.png"
+  },
+  {
+    "title": "Odds and Insights: Decision Quality in Exploratory Data Analysis Under Uncertainty",
+    "authors": [
+      "Abhraneel Sarma",
+      "Xiaoying Pu",
+      "Yuan Cui",
+      "Eli T. Brown",
+      "Michael Correll",
+      "Matthew Kay"
+    ],
+    "venue": "CHI",
+    "year": 2024,
+    "type": "conference",
+    "tags": [],
+    "url": "https://osf.io/xtsfz/",
+    "pdf": "https://osf.io/preprints/osf/qa8dj",
+    "image": "images/odds.png"
+  },
+  {
+    "title": "Heuristics for Supporting Cooperative Dashboard Design",
+    "authors": [
+      "Vidya Setlur",
+      "Michael Correll",
+      "Arvind Satyanarayan",
+      "Melanie Tory"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2023,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/pdf/2308.04514.pdf",
+    "pdf": "https://arxiv.org/pdf/2308.04514.pdf",
+    "image": "images/grice.png"
+  },
+  {
+    "title": "<i>Teru Teru Bōzu</i>: Defensive Raincloud Plots",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "EuroVis",
+    "year": 2023,
+    "type": "conference",
+    "tags": [],
+    "url": "https://observablehq.com/@mcorrell/raincloud-robustness",
+    "pdf": "https://arxiv.org/pdf/2303.17709.pdf",
+    "image": "images/raincloud.png"
+  },
+  {
+    "title": "Troubling Collaboration: Matters of Care for Visualization Design Study",
+    "authors": [
+      "Derya Akbaba",
+      "Devin Lange",
+      "Michael Correll",
+      "Alexander Lex",
+      "Miriah Meyer"
+    ],
+    "venue": "CHI",
+    "year": 2023,
+    "type": "conference",
+    "tags": [],
+    "url": "https://vdl.sci.utah.edu/publications/2023_chi_troubling/",
+    "pdf": "https://sci.utah.edu/~vdl/papers/2023_chi_troubling.pdf",
+    "image": "images/care.png"
+  },
+  {
+    "title": "Are We Making Progress in Visualization Research?",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "BELIV",
+    "year": 2022,
+    "type": "workshop",
+    "tags": [],
+    "url": "https://osf.io/nzpka/",
+    "pdf": "https://arxiv.org/pdf/2208.11810.pdf",
+    "image": "images/progress.png"
+  },
+  {
+    "title": "OSCAR: A Semantic-based Data Binning Approach",
+    "authors": [
+      "Vidya Setlur",
+      "Michael Correll",
+      "Sarah Battersby"
+    ],
+    "venue": "IEEE VIS Short Papers",
+    "year": 2022,
+    "type": "short",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2207.07727",
+    "pdf": "https://arxiv.org/pdf/2207.07727.pdf",
+    "image": "images/oscar.png"
+  },
+  {
+    "title": "Fitting Bell Curves to Data Distributions using Visualization",
+    "authors": [
+      "Eric Newburger",
+      "Michael Correll",
+      "Niklas Elmqvist"
+    ],
+    "venue": "TVCG",
+    "year": 2022,
+    "type": "journal",
+    "tags": [],
+    "url": "https://arxiv.org/pdf/2301.04717.pdf",
+    "pdf": "https://arxiv.org/pdf/2301.04717.pdf",
+    "image": "images/bellcurves.png"
+  },
+  {
+    "title": "Recommendations for Visualization Recommendations: Exploring Preferences and Priorities in Public Health",
+    "authors": [
+      "Calvin Bao",
+      "Siyao Li",
+      "Sarah Flores",
+      "Michael Correll",
+      "Leilani Battle"
+    ],
+    "venue": "CHI",
+    "year": 2022,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2202.01335",
+    "pdf": "https://arxiv.org/pdf/2202.01335.pdf",
+    "image": "images/visrec.png"
+  },
+  {
+    "title": "A graph for every analysis: Mapping visuals onto common analyses using flexplot",
+    "authors": [
+      "Dustin A. Fife",
+      "Gabrielle Longo",
+      "Michael Correll",
+      "Patrice D. Tremoulet"
+    ],
+    "venue": "Behavior Research Methods",
+    "year": 2021,
+    "type": "journal",
+    "tags": [],
+    "url": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
+    "pdf": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
+    "image": "images/flexplot.png"
+  },
+  {
+    "title": "Towards a Theory of Bullshit Visualization",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "alt.VIS",
+    "year": 2021,
+    "type": "alt",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2109.12975",
+    "pdf": "https://arxiv.org/pdf/2109.12975.pdf",
+    "image": "images/bullshit.png"
+  },
+  {
+    "title": "Illegible Semantics: Exploring the Design Space of Metal Logos",
+    "authors": [
+      "Gerrit J. Rijken",
+      "Rene Cutura",
+      "Frank Heyen",
+      "Michael Sedlmair",
+      "Michael Correll",
+      "Jason Dykes",
+      "Noeska Smit"
+    ],
+    "venue": "alt.VIS",
+    "year": 2021,
+    "type": "alt",
+    "tags": [],
+    "url": "https://noeska.github.io/illegiblesemantics/",
+    "pdf": "https://arxiv.org/pdf/2109.01688.pdf",
+    "image": "images/metal.png"
+  },
+  {
+    "title": "Untidy Data: The Unreasonable Effectiveness of Tables",
+    "authors": [
+      "Lyn Bartram",
+      "Michael Correll",
+      "Melanie Tory"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2021,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2106.15005",
+    "pdf": "https://arxiv.org/pdf/2106.15005.pdf",
+    "image": "images/untidy.png"
+  },
+  {
+    "title": "Data-Driven Mark Orientation for Trend Estimation in Scatterplots",
+    "authors": [
+      "Tingting Liu",
+      "Xiaotong Li",
+      "Chen Bao",
+      "Michael Correll",
+      "Changhe Tu",
+      "Oliver Deussen",
+      "Yunhai Wang"
+    ],
+    "venue": "CHI",
+    "year": 2021,
+    "type": "conference",
+    "tags": [],
+    "url": "http://www.yunhaiwang.net/CHI2021/orientation/index.html",
+    "pdf": "http://www.yunhaiwang.net/CHI2021/orientation/files/orientation-chi.pdf",
+    "image": "images/data-driven-mark.png"
+  },
+  {
+    "title": "User Ex Machina: Simulation as a Design Probe in Human-in-the-Loop Text Analytics",
+    "authors": [
+      "Anamaria Crisan",
+      "Michael Correll"
+    ],
+    "venue": "CHI",
+    "year": 2021,
+    "type": "conference",
+    "tags": [],
+    "url": "https://www.tableau.com/research/publications/user-ex-machina-simulation-design-probe-human-loop-text-analytics",
+    "pdf": "https://www.tableau.com/sites/default/files/2023-01/topic-model.pdf",
+    "image": "images/topic-model.png"
+  },
+  {
+    "title": "Vis Ex Machina: An Analysis of Trust in Human versus Algorithmically Generated Visualization Recommendations",
+    "authors": [
+      "Rachael Zehrung",
+      "Astha Singhal",
+      "Michael Correll",
+      "Leilani Battle"
+    ],
+    "venue": "CHI",
+    "year": 2021,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2101.04251",
+    "pdf": "https://arxiv.org/pdf/2101.04251.pdf",
+    "image": "images/recommendation-bias.png"
+  },
+  {
+    "title": "Why Shouldn't All Charts Be Scatter Plots? Beyond Precision-Driven Visualizations",
+    "authors": [
+      "Enrico Bertini",
+      "Michael Correll",
+      "Steven Franconeri"
+    ],
+    "venue": "IEEE VIS Short Papers",
+    "year": 2020,
+    "type": "short",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2008.11310",
+    "pdf": "https://arxiv.org/pdf/2008.11310.pdf",
+    "image": "images/beyond.png"
+  },
+  {
+    "title": "What Can We Actually Learn from Evaluations in the \"Heroic Era\" of Visualization?",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "BELIV",
+    "year": 2020,
+    "type": "workshop",
+    "tags": [],
+    "url": "https://arxiv.org/abs/2008.11250",
+    "pdf": "https://arxiv.org/pdf/2008.11250.pdf",
+    "image": "images/heroic.png"
+  },
+  {
+    "title": "Surfacing Visualization Mirages",
+    "authors": [
+      "Andrew McNutt",
+      "Gordon Kindlmann",
+      "Michael Correll"
+    ],
+    "venue": "CHI",
+    "year": 2020,
+    "type": "conference",
+    "tags": [],
+    "url": "https://github.com/tableau/Visualization-Linting/",
+    "pdf": "https://arxiv.org/pdf/2001.02316.pdf",
+    "image": "images/mirage.png"
+  },
+  {
+    "title": "Truncating the Y-Axis: Threat or Menace?",
+    "authors": [
+      "Michael Correll",
+      "Enrico Bertini",
+      "Steven Franconeri"
+    ],
+    "venue": "CHI",
+    "year": 2020,
+    "type": "conference",
+    "tags": [],
+    "url": "https://osf.io/gz98h/",
+    "pdf": "https://arxiv.org/pdf/1907.02035.pdf",
+    "image": "images/truncation.png"
+  },
+  {
+    "title": "Divining Insights: Visual Analytics Through Cartomancy",
+    "authors": [
+      "Andrew McNutt",
+      "Anamaria Crisan",
+      "Michael Correll"
+    ],
+    "venue": "alt.CHI",
+    "year": 2020,
+    "type": "alt",
+    "tags": [],
+    "url": "http://vis-tarot.github.io/",
+    "pdf": "https://www.tableau.com/sites/default/files/2023-01/altchi-tarot-cameraready.pdf",
+    "image": "images/tarot.png"
+  },
+  {
+    "title": "VisuaLint: Sketchy In Situ Annotations of Chart Construction Errors",
+    "authors": [
+      "Aspen K. Hopkins",
+      "Michael Correll",
+      "Arvind Satyanarayan"
+    ],
+    "venue": "EuroVis",
+    "year": 2020,
+    "type": "conference",
+    "tags": [],
+    "url": "https://osf.io/jwbn2/",
+    "pdf": "http://vis.csail.mit.edu/pubs/visualint.pdf",
+    "image": "images/lint.png"
+  },
+  {
+    "title": "Improving the Robustness of Scagnostics",
+    "authors": [
+      "Yunhai Wang",
+      "Zeyu Wang",
+      "Tingting Liu",
+      "Michael Correll",
+      "Zangling Cheng",
+      "Oliver Deussen",
+      "Michael Sedlmair"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2019,
+    "type": "conference",
+    "tags": [],
+    "url": "https://www.tableau.com/research/publications/improving-robustness-scagnostics",
+    "pdf": "https://visvar.github.io/pdf/wang2020scag.pdf",
+    "image": "images/scagnostics.png"
+  },
+  {
+    "title": "Designing Animated Transitions to Convey Aggregate Operations",
+    "authors": [
+      "Younghoon Kim",
+      "Michael Correll",
+      "Jeffrey Heer"
+    ],
+    "venue": "EuroVis",
+    "year": 2019,
+    "type": "conference",
+    "tags": [],
+    "url": "http://idl.cs.washington.edu/papers/animated-aggregate-operations",
+    "pdf": "http://idl.cs.washington.edu/files/2019-AnimatedAggregates-EuroVis.pdf",
+    "image": "http://idl.cs.washington.edu/static/images/thumbs/animated-aggregate-operations.png"
+  },
+  {
+    "title": "Ethical Dimensions of Visualization Research",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "CHI",
+    "year": 2019,
+    "type": "conference",
+    "tags": [],
+    "url": "https://arxiv.org/abs/1811.07271",
+    "pdf": "https://arxiv.org/pdf/1811.07271.pdf",
+    "image": "images/ethics.png"
+  },
+  {
+    "title": "Looks Good To Me: Visualizations As Sanity Checks",
+    "authors": [
+      "Michael Correll",
+      "Mingwei Li",
+      "Gordon Kindlmann",
+      "Carlos Scheidegger"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2018,
+    "type": "conference",
+    "tags": [],
+    "url": "https://github.com/AlgebraicVis/SanityCheck",
+    "pdf": "https://github.com/AlgebraicVis/SanityCheck/blob/master/InfoVis/preprint.pdf",
+    "image": "images/sanitycheck.png"
+  },
+  {
+    "title": "In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation",
+    "authors": [
+      "Jessica Hullman",
+      "Xiaoli Qiao",
+      "Michael Correll",
+      "Alex Kale",
+      "Matthew Kay"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2018,
+    "type": "conference",
+    "tags": [],
+    "url": "http://visualization.ischool.uw.edu/~xiaoliq/uncertainty_vis_eval/",
+    "pdf": "https://github.com/jhullman/uncertaintyVisEval/blob/master/uncertainty_vis_eval.pdf",
+    "image": "images/uncertaintyeval.png"
+  },
+  {
+    "title": "What Do We Talk About When We Talk About Dashboards?",
+    "authors": [
+      "Alper Sarikaya",
+      "Michael Correll",
+      "Lyn Bartram",
+      "Melanie Tory",
+      "Danyel Fisher"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2018,
+    "type": "conference",
+    "tags": [],
+    "url": "https://www.tableau.com/research/publications/what-do-we-talk-about-when-we-talk-about-dashboards",
+    "pdf": "https://www.tableau.com/sites/default/files/2023-01/DashboardsConspiracy_final.pdf",
+    "image": "images/dashboards.png"
+  },
+  {
+    "title": "Ross-Chernoff Glyphs Or: How Do We Kill Bad Ideas in Visualization?",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "alt.CHI",
+    "year": 2018,
+    "type": "alt",
+    "tags": [],
+    "url": "https://github.com/mcorrell/ross-chernoff",
+    "pdf": "https://github.com/mcorrell/ross-chernoff/blob/master/altCHI-preprint.pdf",
+    "image": "images/ross.png"
+  },
+  {
+    "title": "Value-Suppressing Uncertainty Palettes",
+    "authors": [
+      "Michael Correll",
+      "Dominik Moritz",
+      "Jeffrey Heer"
+    ],
+    "venue": "CHI",
+    "year": 2018,
+    "type": "conference",
+    "tags": [],
+    "url": "http://idl.cs.washington.edu/papers/uncertainty-palettes/",
+    "pdf": "http://idl.cs.washington.edu/files/2018-UncertaintyPalettes-CHI.pdf",
+    "image": "http://idl.cs.washington.edu/static/images/thumbs/uncertainty-palettes.png"
+  },
+  {
+    "title": "Black Hat Visualization",
+    "authors": [
+      "Michael Correll",
+      "Jeffrey Heer"
+    ],
+    "venue": "DECISIVe",
+    "year": 2017,
+    "type": "workshop",
+    "tags": [],
+    "url": "http://idl.cs.washington.edu/papers/blackhatvis",
+    "pdf": "http://idl.cs.washington.edu/files/2017-BlackHatVis-DECISIVe.pdf",
+    "image": "http://idl.cs.washington.edu/static/images/thumbs/blackhatvis.png"
+  },
+  {
+    "title": "Regression by Eye: Estimating Trends in Bivariate Visualizations",
+    "authors": [
+      "Michael Correll",
+      "Jeffrey Heer"
+    ],
+    "venue": "CHI",
+    "year": 2017,
+    "type": "conference",
+    "tags": [],
+    "url": "http://idl.cs.washington.edu/papers/regression-by-eye",
+    "pdf": "http://idl.cs.washington.edu/files/2017-RegressionByEye-CHI.pdf",
+    "image": "http://idl.cs.washington.edu/static/images/thumbs/regression-by-eye.png"
+  },
+  {
+    "title": "Surprise! Bayesian Weighting for De-Biasing Thematic Maps",
+    "authors": [
+      "Michael Correll",
+      "Jeffrey Heer"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2016,
+    "type": "conference",
+    "tags": [],
+    "url": "http://idl.cs.washington.edu/papers/surprise-maps",
+    "pdf": "http://idl.cs.washington.edu/files/2017-SurpriseMaps-InfoVis.pdf",
+    "image": "http://idl.cs.washington.edu/static/images/thumbs/surprise-maps.png"
+  },
+  {
+    "title": "The Semantics of Sketch: A Visual Query System for Time Series Data",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2016,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2016/CG16/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2016/CG16/VAST2016.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2016/CG16/sketch.png"
+  },
+  {
+    "title": "Visualizing Co-occurrence of Events in Populations of Viral Genome Sequences",
+    "authors": [
+      "Alper Sarikaya",
+      "Michael Correll",
+      "Jorge Dinis",
+      "David O'Connor",
+      "Michael Gleicher"
+    ],
+    "venue": "EuroVis",
+    "year": 2016,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/co-occurrence-eurovis2016.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/cooccurviewer.png"
+  },
+  {
+    "title": "Implicit Uncertainty Visualization: Aligning Perception and Statistics",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "DECISIVe",
+    "year": 2015,
+    "type": "workshop",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2015/CG15/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu_submitted.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu.png"
+  },
+  {
+    "title": "Improving Visual Statistics",
+    "authors": [
+      "Michael Correll"
+    ],
+    "venue": "PhD Thesis, University of Wisconsin-Madison",
+    "year": 2015,
+    "type": "thesis",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/dissertation.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/Preview.png"
+  },
+  {
+    "title": "LayerCake: a tool for the visual comparison of viral deep sequencing data",
+    "authors": [
+      "Michael Correll",
+      "Adam Bailey",
+      "Alper Sarikaya",
+      "David O'Connor",
+      "Michael Gleicher"
+    ],
+    "venue": "Bioinformatics",
+    "year": 2015,
+    "type": "journal",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/",
+    "image": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/SHFV.png"
+  },
+  {
+    "title": "Bad for Data, Good for the Brain : Knowledge-First Axioms For Visualization Design",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "DECISIVe",
+    "year": 2014,
+    "type": "workshop",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/",
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/flys.png"
+  },
+  {
+    "title": "Ensemble Processing of Color and Shape: Beyond Mean Judgments",
+    "authors": [
+      "Danielle Albers",
+      "Michael Correll",
+      "Michael Gleicher",
+      "Steve Franconeri"
+    ],
+    "venue": "Journal of Vision",
+    "year": 2014,
+    "type": "journal",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/beyond_mean_judgments.pdf",
+    "extra_links": [
+      {
+        "label": "pdf",
+        "url": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.pdf"
+      }
+    ],
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.png"
+  },
+  {
+    "title": "Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2014,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Error Bars Considered Harmful Exploring Alternate Encodings for Mean and Error.pdf",
+    "extra_links": [
+      {
+        "label": "pdf",
+        "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Preprint.pdf"
+      }
+    ],
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Examples.png"
+  },
+  {
+    "title": "High Genetic Diversity and Adaptive Potential of Two Simian Hemorrhagic Fever Viruses in a Wild Primate Population",
+    "authors": [
+      "Adam Bailey",
+      "Michael Lauck",
+      "Andrea Weiler",
+      "Samuel Sibley",
+      "Jorge Dinis",
+      "Zachary Bergman",
+      "Chase Nelson",
+      "Michael Correll",
+      "Michael Gleicher",
+      "David Hyeroba",
+      "Alex Tumukunde",
+      "Geoffrey Weny",
+      "Colin Chapman",
+      "Jens Kuhn",
+      "Austin Hughes",
+      "Thomas Friedrich",
+      "Tony Goldberg",
+      "David O'Connor"
+    ],
+    "venue": "PLoS ONE",
+    "year": 2014,
+    "type": "journal",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/",
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/journal.pone.0090714.g004.png"
+  },
+  {
+    "title": "Navigating Reductionism and Holism in Evaluation",
+    "authors": [
+      "Michael Correll",
+      "Eric Alexander",
+      "Danielle Albers",
+      "Alper Sarikaya",
+      "Michael Gleicher"
+    ],
+    "venue": "BELIV",
+    "year": 2014,
+    "type": "workshop",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/24-correll.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/puzzle.png"
+  },
+  {
+    "title": "Task-Driven Evaluation of Aggregation in Time Series Visualization",
+    "authors": [
+      "Danielle Albers",
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "CHI",
+    "year": 2014,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/affordances-preprint.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/AllConditions.png"
+  },
+  {
+    "title": "Error Bars Considered Harmful",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "IEEE VIS Poster",
+    "year": 2013,
+    "type": "poster",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2013/CG13/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CG13/13-Correll-InfoVis-ErrorBars.pdf",
+    "extra_links": [
+      {
+        "label": "pdf",
+        "url": "http://graphics.cs.wisc.edu/Papers/2013/CG13/paper153.pdf"
+      }
+    ],
+    "image": "http://graphics.cs.wisc.edu/Papers/2013/CG13/Normal.png"
+  },
+  {
+    "title": "Perception of Average Value in Multiclass Scatterplots",
+    "authors": [
+      "Michael Gleicher",
+      "Michael Correll",
+      "Christine Nothelfer",
+      "Steve Franconeri"
+    ],
+    "venue": "IEEE VIS",
+    "year": 2013,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/scatter-preprint.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/practice.png"
+  },
+  {
+    "title": "Quantity Estimation in Visualizations of Tagged Text",
+    "authors": [
+      "Michael Correll",
+      "Eric Alexander",
+      "Michael Gleicher"
+    ],
+    "venue": "CHI",
+    "year": 2013,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/chi2013.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/exp5_none.png"
+  },
+  {
+    "title": "Comparing Averages in Time Series Data",
+    "authors": [
+      "Michael Correll",
+      "Danielle Albers",
+      "Steve Franconeri",
+      "Michael Gleicher"
+    ],
+    "venue": "CHI",
+    "year": 2012,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/chi3.pdf",
+    "extra_links": [
+      {
+        "label": "pdf",
+        "url": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/Comparing Averages in Time Series Data.pdf"
+      }
+    ],
+    "image": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/conditions.png"
+  },
+  {
+    "title": "Conditional CD8+ T Cell Escape during Acute Simian Immunodeficiency Virus Infection",
+    "authors": [
+      "Shelby O'Connor",
+      "Ericka Becker",
+      "Jason Weinfurter",
+      "Emily Chin",
+      "Melisa Budde",
+      "Emma Gostick",
+      "Michael Correll",
+      "Michael Gleicher",
+      "Austin Hughes",
+      "David Price",
+      "Thomas Friedrich",
+      "David O'Connor"
+    ],
+    "venue": "Journal of Virology",
+    "year": 2012,
+    "type": "journal",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/",
+    "image": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/graphs.png"
+  },
+  {
+    "title": "What Shakespeare Taught Us About Text Visualization",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "Workshop on Interactive Visual Text Analytics",
+    "year": 2012,
+    "type": "workshop",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2012/CG12/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CG12/final.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2012/CG12/shake.gif"
+  },
+  {
+    "title": "Exploring Collections of Tagged Text for Literary Scholarship",
+    "authors": [
+      "Michael Correll",
+      "Michael Witmore",
+      "Michael Gleicher"
+    ],
+    "venue": "EuroVis",
+    "year": 2011,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/paper.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/masquecs.png"
+  },
+  {
+    "title": "Visualizing Virus Population Variability From Next Generation Sequencing Data",
+    "authors": [
+      "Michael Correll",
+      "Subhadip Ghosh",
+      "David O'Connor",
+      "Michael Gleicher"
+    ],
+    "venue": "BioVis",
+    "year": 2011,
+    "type": "conference",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/paper144.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/layercake.PNG"
+  },
+  {
+    "title": "Poster: Understanding Tagged Text",
+    "authors": [
+      "Michael Correll",
+      "Michael Gleicher"
+    ],
+    "venue": "IEEE VIS Poster",
+    "year": 2010,
+    "type": "poster",
+    "tags": [],
+    "url": "http://graphics.cs.wisc.edu/Papers/2010/CG10/",
+    "pdf": "http://graphics.cs.wisc.edu/Papers/2010/CG10/paper.pdf",
+    "image": "http://graphics.cs.wisc.edu/Papers/2010/CG10/shakespearelikeloveslabourslost.png"
+  }
+]

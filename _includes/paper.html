@@ -1,0 +1,45 @@
+{%- comment -%}
+  Renders one paper. Usage: include paper.html paper=p
+  Relative paths (images/foo.png, papers/foo.pdf) are resolved against the
+  site root; anything containing :// is used as-is.
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+{%- assign url = p.url -%}
+{%- unless url contains '://' -%}{%- assign url = '/' | append: url | relative_url -%}{%- endunless -%}
+{%- assign pdf = p.pdf -%}
+{%- if pdf -%}{%- unless pdf contains '://' -%}{%- assign pdf = '/' | append: pdf | relative_url -%}{%- endunless -%}{%- endif -%}
+<div class="paper" data-type="{{ p.type }}" data-year="{{ p.year }}" data-tags="{{ p.tags | join: '|' }}">
+  <div class="thumb image"><div>
+    {%- if p.image -%}
+    {%- assign img = p.image -%}
+    {%- unless img contains '://' -%}{%- assign img = '/' | append: img | relative_url -%}{%- endunless -%}
+    <a href="{{ url }}"><img src="{{ img }}" alt="Teaser image for {{ p.title | strip_html | escape }}" loading="lazy" /></a>
+    {%- endif -%}
+  </div></div>
+  <div class="ref">
+    <div class="title">
+      <a href="{{ url }}">{{ p.title }}</a> &nbsp;
+      {%- if pdf %}
+      <a href="{{ pdf }}"><img class="doc" src="{{ '/images/pdf.png' | relative_url }}" width="19" height="19" alt="PDF" /></a>
+      {%- endif -%}
+      {%- for link in p.extra_links %}
+      {%- assign lurl = link.url -%}
+      {%- unless lurl contains '://' -%}{%- assign lurl = '/' | append: lurl | relative_url -%}{%- endunless -%}
+      {%- if link.label == 'pdf' %}
+      <a href="{{ lurl }}"><img class="doc" src="{{ '/images/pdf.png' | relative_url }}" width="19" height="19" alt="PDF" /></a>
+      {%- else %}
+      <a class="extra-link" href="{{ lurl }}">[{{ link.label }}]</a>
+      {%- endif -%}
+      {%- endfor %}
+    </div>
+    <div class="authors">
+      {%- for name in p.authors -%}
+      {%- assign link = site.data.people[name] -%}
+      <span class="author{% if name == site.me %} me{% endif %}">{% if link %}<a href="{{ link }}">{{ name }}</a>{% else %}{{ name }}{% endif %}</span>{% unless forloop.last %}, {% endunless %}
+      {%- endfor -%}
+    </div>
+    <div class="conf">
+      {{ p.venue }} {{ p.year }}{% if p.status %} ({{ p.status }}){% endif %}
+    </div>
+  </div>
+</div>

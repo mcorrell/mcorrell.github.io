@@ -1,0 +1,20 @@
+<div id="header">
+  <div id="headshot">
+    <a href="{{ '/' | relative_url }}"><img title="Michael Correll" src="{{ '/images/Correll.png' | relative_url }}" height="100" alt="Picture of Michael Correll"/></a>
+  </div>
+
+  <div id="headerText">
+    <div>Michael Correll</div>
+    <div>Research Associate Professor</div>
+    <div>Roux Institute, Northeastern University</div>
+  </div>
+  <div id="logo">
+    <a href="https://roux.northeastern.edu/"><img title="Northeastern" src="{{ '/images/nlogo.jpeg' | relative_url }}" alt="Northeastern University Logo"/></a>
+  </div>
+</div>
+
+<nav id="menu">
+  {%- for item in site.data.navigation %}
+  <a href="{{ item.url | relative_url }}"><div{% if page.url == item.url or page.nav == item.title %} class="active"{% endif %}>{{ item.title }}</div></a>
+  {%- endfor %}
+</nav>

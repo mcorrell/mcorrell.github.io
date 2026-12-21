@@ -1,0 +1,22 @@
+title: Michael Correll
+description: Michael Correll — information visualization research
+keywords: "Michael Correll, visualization, seattle, washingtion, madison, tableau, northeastern, portland, data visualization, information visualization"
+email: m.correll_at_northeastern.edu
+
+# Public address of the site. Used by the CV page's embedded PDF viewer.
+url: "https://correll.io"
+# Leave empty when the site is served from the root of a domain
+# (correll.io, or mcorrell.github.io). If you serve it from a project
+# subpath such as mcorrell.github.io/website, set this to "/website".
+baseurl: ""
+
+# The author name that gets the "me" class in author lists (style it in style.css).
+me: Michael Correll
+
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

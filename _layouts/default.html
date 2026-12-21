@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="keywords" content="{{ site.keywords }}" />
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link href="{{ '/style.css' | relative_url }}" rel="stylesheet" type="text/css" media="screen" />
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" />
+</head>
+<body>
+  {% include header.html %}
+
+  <div id="container">
+    {{ content }}
+  </div>
+
+  {% include footer.html %}
+</body>
+</html>

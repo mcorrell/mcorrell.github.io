@@ -1,0 +1,277 @@
+body{
+  font-family: Optima,Georgia,Times,serif;
+  font-size: 14px;
+  color: #333333;
+  max-width: 1000px;
+}
+
+h1{
+  color: #D41B2C;
+  font-size: 36px;
+  font-family: Futura, sans-serif;
+  font-weight: bold;
+}
+
+h3{
+  font-size: 18px;
+  font-weight: normal;
+}
+
+#header{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  height: 150px;
+}
+
+#headerText{
+  display: flex;
+  flex-direction: column;
+  height: 120px;
+  margin-top: 15px;
+}
+
+#headerText div:first-child{
+  color: #D41B2C;
+  font-size: 36px;
+  font-family: Futura, sans-serif;
+  font-weight: bold;
+}
+
+#headerText div{
+  font-size: 16px;
+  font-weight: normal;
+}
+
+#headshot{
+  padding: 10px;
+}
+
+#logo{
+  padding: 10px;
+  margin-left: auto;
+  margin-right: 40px;
+}
+
+#logo img{
+  max-height: 80px;
+}
+
+#menu {
+  float:left;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, #D41B2C 60%, rgba(255,255,255,0));
+  font-family: Futura, sans-serif;
+}
+
+#menu div{
+  padding: 15px;
+  font-weight: bold;
+}
+
+#menu a{
+  text-transform: uppercase;
+  font-size: 14 px;
+  color: #FFFFFF;
+  text-decoration: none;
+  text-align: center;
+}
+
+#menu div:hover {
+  color: #262626;
+}
+
+#menu .active{
+  color: #262626;
+}
+
+#container {
+  background-color: #FFFFFF;
+  min-height: 300px;
+  margin-top: 60px;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.ribbon {
+  max-width: 100%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.leftImg {
+  height: 250px;
+  max-width: 100%;
+  padding: 10px;
+  float: left;
+}
+
+.rightImg {
+  height: 300px;
+  max-width: 100%;
+  padding: 10px;
+  float: right;
+}
+
+#footer {
+  padding: 0px 0px 15px 0px;
+}
+
+#footer p {
+  font-size: 11px;
+  text-align: center;
+  color: #333333;
+}
+
+#footer a {
+}
+
+.thumb{
+  float: left;
+  display: flex;
+  align-items: flex-start;
+}
+
+.thumb img{
+  margin-top: 5px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 70px;
+  max-height: 37px;
+  border: 2px solid;
+}
+
+.thumb img:hover{
+    box-shadow: 0 0 10px;
+}
+
+.ref{
+  padding-bottom: 40px;
+  padding-left: 25px;
+  margin-left: 20px;
+  display: table-cell;
+}
+
+.title{
+  font-family: Futura, sans-serif;
+  font-size: 15px;
+}
+
+.title a{
+  color: #D41B2C;
+}
+
+.doc {
+  position: relative;
+  top: 5px;
+}
+
+a:link{
+  color: #D41B2C;
+  text-decoration: none;
+}
+
+a:visited{
+  color: #D41B2C;
+  text-decoration: none;
+}
+
+a:hover{
+  text-decoration: underline;
+}
+
+/* ---- Publication list (Jekyll version) ---- */
+
+[hidden] {
+  display: none !important;
+}
+
+.paper {
+  overflow: hidden;
+}
+
+.year {
+  font-family: Futura, sans-serif;
+  color: #262626;
+  border-bottom: 1px solid #e3e3e3;
+  padding-bottom: 4px;
+  margin: 10px 0 20px 0;
+}
+
+.extra-link {
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+/* Style your own name in author lists here, e.g. font-weight: bold; */
+.author.me {
+}
+
+.pub-filters {
+  margin: 10px 0 25px 0;
+  font-family: Futura, sans-serif;
+}
+
+.pub-search {
+  width: 100%;
+  max-width: 420px;
+  box-sizing: border-box;
+  padding: 7px 10px;
+  font-size: 14px;
+  font-family: Optima, Georgia, Times, serif;
+  border: 1px solid #bdbdbd;
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+
+.pub-search:focus {
+  outline: 2px solid #D41B2C;
+  outline-offset: 0;
+  border-color: #D41B2C;
+}
+
+.pub-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.pub-filters button {
+  font-family: Futura, sans-serif;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #D41B2C;
+  background: #FFFFFF;
+  border: 1px solid #D41B2C;
+  border-radius: 3px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.pub-filters button:hover {
+  background: #fbe9eb;
+}
+
+.pub-filters button.active {
+  color: #FFFFFF;
+  background: #D41B2C;
+}
+
+.pub-filters .count {
+  opacity: 0.7;
+  font-size: 11px;
+}
+
+.pub-status {
+  font-size: 12px;
+  color: #666666;
+  margin: 4px 0 0 0;
+  min-height: 1em;
+}

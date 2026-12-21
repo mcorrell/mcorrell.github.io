@@ -1,0 +1,16 @@
+# Allowed values for the "type" field in papers.json, in the order the
+# filter buttons appear. Add a new entry here if you invent a new type.
+- id: conference
+  label: Conference
+- id: journal
+  label: Journal
+- id: short
+  label: Short paper
+- id: workshop
+  label: Workshop
+- id: alt
+  label: alt.VIS / alt.CHI
+- id: poster
+  label: Poster
+- id: thesis
+  label: Thesis

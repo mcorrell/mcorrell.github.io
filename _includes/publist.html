@@ -1,0 +1,63 @@
+{%- comment -%}
+  Publication list built from _data/papers.json.
+
+  Every parameter is optional:
+    type="journal"      only papers whose "type" matches (see _data/paper_types.yml)
+    tag="ethics"        only papers whose "tags" list contains this tag
+    year="2024"         only papers from this year
+    venue="CHI"         only papers whose "venue" matches exactly
+    limit=5             at most this many papers (newest first)
+    years=false         don't split the list into year headings
+    filters=true        show search box and filter buttons above the list
+
+  Examples:
+    include publist.html filters=true
+    include publist.html tag="ethics" years=false
+    include publist.html limit=5 years=false
+{%- endcomment -%}
+{%- assign papers = site.data.papers -%}
+{%- if include.type -%}{%- assign papers = papers | where: "type", include.type -%}{%- endif -%}
+{%- if include.tag -%}{%- assign papers = papers | where: "tags", include.tag -%}{%- endif -%}
+{%- if include.year -%}{%- assign papers = papers | where: "year", include.year -%}{%- endif -%}
+{%- if include.venue -%}{%- assign papers = papers | where: "venue", include.venue -%}{%- endif -%}
+{%- comment -%} Papers are grouped by year, newest first; within a year they keep their order in papers.json. {%- endcomment -%}
+{%- assign groups = papers | group_by: "year" | sort: "name" | reverse -%}
+{%- if include.limit -%}{%- assign remaining = include.limit | plus: 0 -%}{%- else -%}{%- assign remaining = 100000 -%}{%- endif -%}
+
+{%- if include.filters %}
+<div class="pub-filters" data-pub-filters hidden>
+  <input type="search" class="pub-search" placeholder="Search titles, authors, venues…" aria-label="Search publications" data-filter-search />
+  <div class="pub-filter-row" role="group" aria-label="Filter by type">
+    <button type="button" class="active" data-filter="type" data-value="">All <span class="count">{{ papers | size }}</span></button>
+    {%- for t in site.data.paper_types -%}
+    {%- assign n = papers | where: "type", t.id | size -%}
+    {%- if n > 0 %}
+    <button type="button" data-filter="type" data-value="{{ t.id }}">{{ t.label }} <span class="count">{{ n }}</span></button>
+    {%- endif -%}
+    {%- endfor %}
+  </div>
+  <div class="pub-filter-row" role="group" aria-label="Filter by topic" data-tag-row hidden></div>
+  <p class="pub-status" aria-live="polite" data-filter-status></p>
+</div>
+{%- endif %}
+
+<div class="results list" data-publist>
+{%- for group in groups -%}
+  {%- if remaining <= 0 -%}{%- break -%}{%- endif %}
+  <section class="year-group" data-year-group="{{ group.name }}">
+    {%- unless include.years == false or include.years == "false" %}
+    <h3 class="year">{{ group.name }}</h3>
+    {%- endunless -%}
+    {%- for p in group.items -%}
+      {%- if remaining <= 0 -%}{%- break -%}{%- endif %}
+      {% include paper.html paper=p %}
+      {%- assign remaining = remaining | minus: 1 -%}
+    {%- endfor %}
+  </section>
+{%- endfor %}
+</div>
+<br style="clear:both"/>
+
+{%- if include.filters %}
+<script src="{{ '/assets/js/pubfilter.js' | relative_url }}" defer></script>
+{%- endif %}
