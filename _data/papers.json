@@ -74,7 +74,7 @@
     "venue": "EuroVis Short Papers",
     "year": 2026,
     "type": "short",
-    "tags": [],
+    "tags": ["domain study"],
     "url": "https://arxiv.org/abs/2604.25818",
     "pdf": "https://arxiv.org/abs/2604.25818",
     "image": "images/mwo.png"
@@ -90,7 +90,7 @@
     "venue": "TVCG",
     "year": 2025,
     "type": "journal",
-    "tags": [],
+    "tags": ["time series"],
     "url": "https://arxiv.org/abs/2510.11927",
     "pdf": "https://arxiv.org/abs/2510.11927",
     "image": "images/steno.png"
@@ -131,7 +131,7 @@
     "venue": "IEEE VIS",
     "year": 2025,
     "type": "conference",
-    "tags": ["ethnography","metascience"],
+    "tags": ["ethnography"],
     "url": "https://osf.io/preprints/osf/dfr4p_v2",
     "pdf": "https://osf.io/preprints/osf/dfr4p_v2",
     "image": "images/suitcase.png"
@@ -146,7 +146,7 @@
     "venue": "CHI",
     "year": 2025,
     "type": "conference",
-    "tags": ["rhetoric","historical"],
+    "tags": ["rhetoric","historical datavis"],
     "url": "https://arxiv.org/abs/2501.14903",
     "pdf": "https://arxiv.org/abs/2501.14903",
     "image": "images/octopus.png"
@@ -164,7 +164,7 @@
     "venue": "TVCG",
     "year": 2024,
     "type": "journal",
-    "tags": [],
+    "tags": ["dashboards"],
     "url": "https://ieeexplore.ieee.org/abstract/document/10745882",
     "pdf": "https://ieeexplore.ieee.org/abstract/document/10745882",
     "image": "images/census.png"
@@ -264,7 +264,7 @@
     "venue": "Digital Humanities",
     "year": 2024,
     "type": "conference",
-    "tags": ["ethics"],
+    "tags": ["ethics","historical datavis","digital humanities"],
     "url": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
     "pdf": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
     "image": "images/ethics-2.png"
@@ -278,7 +278,7 @@
     "venue": "CHI",
     "year": 2024,
     "type": "conference",
-    "tags": ["historical"],
+    "tags": ["historical datavis"],
     "url": "https://arxiv.org/pdf/2402.05014.pdf",
     "pdf": "https://arxiv.org/pdf/2402.05014.pdf",
     "image": "images/anatomy.png"
@@ -296,7 +296,7 @@
     "venue": "CHI",
     "year": 2024,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["uncertainty"],
     "url": "https://osf.io/xtsfz/",
     "pdf": "https://osf.io/preprints/osf/qa8dj",
     "image": "images/odds.png"
@@ -312,7 +312,7 @@
     "venue": "IEEE VIS",
     "year": 2023,
     "type": "conference",
-    "tags": [],
+    "tags": ["dashboards"],
     "url": "https://arxiv.org/pdf/2308.04514.pdf",
     "pdf": "https://arxiv.org/pdf/2308.04514.pdf",
     "image": "images/grice.png"
@@ -325,7 +325,7 @@
     "venue": "EuroVis",
     "year": 2023,
     "type": "conference",
-    "tags": ["statistics","trust"],
+    "tags": ["visual statistics","trust"],
     "url": "https://observablehq.com/@mcorrell/raincloud-robustness",
     "pdf": "https://arxiv.org/pdf/2303.17709.pdf",
     "image": "images/raincloud.png"
@@ -370,7 +370,7 @@
     "venue": "IEEE VIS Short Papers",
     "year": 2022,
     "type": "short",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "https://arxiv.org/abs/2207.07727",
     "pdf": "https://arxiv.org/pdf/2207.07727.pdf",
     "image": "images/oscar.png"
@@ -385,7 +385,7 @@
     "venue": "TVCG",
     "year": 2022,
     "type": "journal",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "https://arxiv.org/pdf/2301.04717.pdf",
     "pdf": "https://arxiv.org/pdf/2301.04717.pdf",
     "image": "images/bellcurves.png"
@@ -402,7 +402,7 @@
     "venue": "CHI",
     "year": 2022,
     "type": "conference",
-    "tags": [],
+    "tags": ["trust"],
     "url": "https://arxiv.org/abs/2202.01335",
     "pdf": "https://arxiv.org/pdf/2202.01335.pdf",
     "image": "images/visrec.png"
@@ -418,7 +418,7 @@
     "venue": "Behavior Research Methods",
     "year": 2021,
     "type": "journal",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
     "pdf": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
     "image": "images/flexplot.png"
@@ -484,7 +484,7 @@
     "venue": "CHI",
     "year": 2021,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "http://www.yunhaiwang.net/CHI2021/orientation/index.html",
     "pdf": "http://www.yunhaiwang.net/CHI2021/orientation/files/orientation-chi.pdf",
     "image": "images/data-driven-mark.png"
@@ -498,7 +498,7 @@
     "venue": "CHI",
     "year": 2021,
     "type": "conference",
-    "tags": [],
+    "tags": ["text visualization"],
     "url": "https://www.tableau.com/research/publications/user-ex-machina-simulation-design-probe-human-loop-text-analytics",
     "pdf": "https://www.tableau.com/sites/default/files/2023-01/topic-model.pdf",
     "image": "images/topic-model.png"
@@ -514,7 +514,7 @@
     "venue": "CHI",
     "year": 2021,
     "type": "conference",
-    "tags": ["trust"],
+    "tags": ["trust","dashboards"],
     "url": "https://arxiv.org/abs/2101.04251",
     "pdf": "https://arxiv.org/pdf/2101.04251.pdf",
     "image": "images/recommendation-bias.png"
@@ -529,7 +529,7 @@
     "venue": "IEEE VIS Short Papers",
     "year": 2020,
     "type": "short",
-    "tags": [],
+    "tags": ["visual statistics"],
     "url": "https://arxiv.org/abs/2008.11310",
     "pdf": "https://arxiv.org/pdf/2008.11310.pdf",
     "image": "images/beyond.png"
@@ -621,7 +621,7 @@
     "venue": "IEEE VIS",
     "year": 2019,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "https://www.tableau.com/research/publications/improving-robustness-scagnostics",
     "pdf": "https://visvar.github.io/pdf/wang2020scag.pdf",
     "image": "images/scagnostics.png"
@@ -636,7 +636,7 @@
     "venue": "EuroVis",
     "year": 2019,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "http://idl.cs.washington.edu/papers/animated-aggregate-operations",
     "pdf": "http://idl.cs.washington.edu/files/2019-AnimatedAggregates-EuroVis.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/animated-aggregate-operations.png"
@@ -699,7 +699,7 @@
     "venue": "IEEE VIS",
     "year": 2018,
     "type": "conference",
-    "tags": [],
+    "tags": ["dashboards"],
     "url": "https://www.tableau.com/research/publications/what-do-we-talk-about-when-we-talk-about-dashboards",
     "pdf": "https://www.tableau.com/sites/default/files/2023-01/DashboardsConspiracy_final.pdf",
     "image": "images/dashboards.png"
@@ -755,7 +755,7 @@
     "venue": "CHI",
     "year": 2017,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["visual statistics","time series"],
     "url": "http://idl.cs.washington.edu/papers/regression-by-eye",
     "pdf": "http://idl.cs.washington.edu/files/2017-RegressionByEye-CHI.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/regression-by-eye.png"
@@ -769,7 +769,7 @@
     "venue": "IEEE VIS",
     "year": 2016,
     "type": "conference",
-    "tags": ["statistics"],
+    "tags": ["visual statistics"],
     "url": "http://idl.cs.washington.edu/papers/surprise-maps",
     "pdf": "http://idl.cs.washington.edu/files/2017-SurpriseMaps-InfoVis.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/surprise-maps.png"
@@ -783,7 +783,7 @@
     "venue": "IEEE VIS",
     "year": 2016,
     "type": "conference",
-    "tags": [],
+    "tags": ["time series"],
     "url": "http://graphics.cs.wisc.edu/Papers/2016/CG16/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2016/CG16/VAST2016.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2016/CG16/sketch.png"
@@ -800,7 +800,7 @@
     "venue": "EuroVis",
     "year": 2016,
     "type": "conference",
-    "tags": [],
+    "tags": ["genomics","domain study"],
     "url": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/co-occurrence-eurovis2016.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/cooccurviewer.png"
@@ -814,7 +814,7 @@
     "venue": "DECISIVe",
     "year": 2015,
     "type": "workshop",
-    "tags": [],
+    "tags": ["uncertainty","visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2015/CG15/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu_submitted.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu.png"
@@ -827,7 +827,7 @@
     "venue": "PhD Thesis, University of Wisconsin-Madison",
     "year": 2015,
     "type": "thesis",
-    "tags": [],
+    "tags": ["visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/dissertation.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/Preview.png"
@@ -844,7 +844,7 @@
     "venue": "Bioinformatics",
     "year": 2015,
     "type": "journal",
-    "tags": [],
+    "tags": ["genomics","domain study"],
     "url": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/",
     "image": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/SHFV.png"
   },
@@ -857,7 +857,7 @@
     "venue": "DECISIVe",
     "year": 2014,
     "type": "workshop",
-    "tags": [],
+    "tags": ["visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/",
     "image": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/flys.png"
   },
@@ -872,7 +872,7 @@
     "venue": "Journal of Vision",
     "year": 2014,
     "type": "journal",
-    "tags": [],
+    "tags": ["visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/beyond_mean_judgments.pdf",
     "extra_links": [
@@ -892,7 +892,7 @@
     "venue": "IEEE VIS",
     "year": 2014,
     "type": "conference",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Error Bars Considered Harmful Exploring Alternate Encodings for Mean and Error.pdf",
     "extra_links": [
@@ -928,7 +928,7 @@
     "venue": "PLoS ONE",
     "year": 2014,
     "type": "journal",
-    "tags": [],
+    "tags": ["genomics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/",
     "image": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/journal.pone.0090714.g004.png"
   },
@@ -944,7 +944,7 @@
     "venue": "BELIV",
     "year": 2014,
     "type": "workshop",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/24-correll.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/puzzle.png"
@@ -959,7 +959,7 @@
     "venue": "CHI",
     "year": 2014,
     "type": "conference",
-    "tags": [],
+    "tags": ["time series","visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/affordances-preprint.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/AllConditions.png"
@@ -973,7 +973,7 @@
     "venue": "IEEE VIS Poster",
     "year": 2013,
     "type": "poster",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "http://graphics.cs.wisc.edu/Papers/2013/CG13/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CG13/13-Correll-InfoVis-ErrorBars.pdf",
     "extra_links": [
@@ -995,7 +995,7 @@
     "venue": "IEEE VIS",
     "year": 2013,
     "type": "conference",
-    "tags": [],
+    "tags": ["visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/scatter-preprint.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/practice.png"
@@ -1010,7 +1010,7 @@
     "venue": "CHI",
     "year": 2013,
     "type": "conference",
-    "tags": [],
+    "tags": ["text visualization","visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/chi2013.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/exp5_none.png"
@@ -1026,7 +1026,7 @@
     "venue": "CHI",
     "year": 2012,
     "type": "conference",
-    "tags": [],
+    "tags": ["time series","visual statistics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/chi3.pdf",
     "extra_links": [
@@ -1056,7 +1056,7 @@
     "venue": "Journal of Virology",
     "year": 2012,
     "type": "journal",
-    "tags": [],
+    "tags": ["genomics"],
     "url": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/",
     "image": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/graphs.png"
   },
@@ -1069,7 +1069,7 @@
     "venue": "Workshop on Interactive Visual Text Analytics",
     "year": 2012,
     "type": "workshop",
-    "tags": [],
+    "tags": ["digital humanities","text visualization"],
     "url": "http://graphics.cs.wisc.edu/Papers/2012/CG12/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CG12/final.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2012/CG12/shake.gif"
@@ -1084,7 +1084,7 @@
     "venue": "EuroVis",
     "year": 2011,
     "type": "conference",
-    "tags": [],
+    "tags": ["digital humanities","text visualization","domain study"],
     "url": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/paper.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/masquecs.png"
@@ -1100,7 +1100,7 @@
     "venue": "BioVis",
     "year": 2011,
     "type": "conference",
-    "tags": [],
+    "tags": ["genomics","domain study"],
     "url": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/paper144.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/layercake.PNG"
@@ -1114,7 +1114,7 @@
     "venue": "IEEE VIS Poster",
     "year": 2010,
     "type": "poster",
-    "tags": [],
+    "tags": ["digital humanities","text visualization"],
     "url": "http://graphics.cs.wisc.edu/Papers/2010/CG10/",
     "pdf": "http://graphics.cs.wisc.edu/Papers/2010/CG10/paper.pdf",
     "image": "http://graphics.cs.wisc.edu/Papers/2010/CG10/shakespearelikeloveslabourslost.png"
