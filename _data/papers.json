@@ -9,7 +9,7 @@
     "venue": "IEEE VIS",
     "year": 2026,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethics"],
     "url": "https://arxiv.org/abs/2607.21732",
     "pdf": "https://arxiv.org/abs/2607.21732",
     "image": "images/ethics-3.png"
@@ -24,7 +24,7 @@
     "venue": "IEEE VIS Short Papers",
     "year": 2026,
     "type": "short",
-    "tags": [],
+    "tags": ["rhetoric","deception","trust"],
     "url": "https://arxiv.org/abs/2607.14152",
     "pdf": "https://arxiv.org/abs/2607.14152",
     "image": "images/xai.png"
@@ -41,7 +41,7 @@
     "venue": "IEEE VIS",
     "year": 2026,
     "type": "conference",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "https://arxiv.org/abs/2607.07463",
     "pdf": "https://arxiv.org/abs/2607.07463",
     "image": "images/incentives.png"
@@ -59,7 +59,7 @@
     "venue": "IEEE VIS",
     "year": 2026,
     "type": "conference",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "https://arxiv.org/abs/2608.00433",
     "pdf": "https://arxiv.org/abs/2608.00433",
     "image": "images/mfv.png"
@@ -104,7 +104,7 @@
     "venue": "alt.VIS",
     "year": 2025,
     "type": "alt",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "https://arxiv.org/abs/2509.08213",
     "pdf": "https://arxiv.org/abs/2509.08213",
     "image": "images/ekeziel.png"
@@ -131,7 +131,7 @@
     "venue": "IEEE VIS",
     "year": 2025,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethnography","metascience"],
     "url": "https://osf.io/preprints/osf/dfr4p_v2",
     "pdf": "https://osf.io/preprints/osf/dfr4p_v2",
     "image": "images/suitcase.png"
@@ -146,7 +146,7 @@
     "venue": "CHI",
     "year": 2025,
     "type": "conference",
-    "tags": [],
+    "tags": ["rhetoric","historical"],
     "url": "https://arxiv.org/abs/2501.14903",
     "pdf": "https://arxiv.org/abs/2501.14903",
     "image": "images/octopus.png"
@@ -200,7 +200,7 @@
     "venue": "BELIV",
     "year": 2024,
     "type": "workshop",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "https://osf.io/preprints/osf/d849a?view_only=",
     "pdf": "https://osf.io/preprints/osf/d849a?view_only=",
     "image": "images/telephone.png"
@@ -246,7 +246,7 @@
     "venue": "IEEE VIS Short Papers",
     "year": 2024,
     "type": "short",
-    "tags": [],
+    "tags": ["trust"],
     "url": "https://arxiv.org/pdf/2407.14042",
     "pdf": "https://arxiv.org/pdf/2407.14042",
     "image": "images/dataguards.png"
@@ -264,7 +264,7 @@
     "venue": "Digital Humanities",
     "year": 2024,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethics"],
     "url": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
     "pdf": "https://kclpure.kcl.ac.uk/portal/en/publications/visualization-ethics-a-case-study-approach",
     "image": "images/ethics-2.png"
@@ -278,7 +278,7 @@
     "venue": "CHI",
     "year": 2024,
     "type": "conference",
-    "tags": [],
+    "tags": ["historical"],
     "url": "https://arxiv.org/pdf/2402.05014.pdf",
     "pdf": "https://arxiv.org/pdf/2402.05014.pdf",
     "image": "images/anatomy.png"
@@ -296,7 +296,7 @@
     "venue": "CHI",
     "year": 2024,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "https://osf.io/xtsfz/",
     "pdf": "https://osf.io/preprints/osf/qa8dj",
     "image": "images/odds.png"
@@ -325,7 +325,7 @@
     "venue": "EuroVis",
     "year": 2023,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics","trust"],
     "url": "https://observablehq.com/@mcorrell/raincloud-robustness",
     "pdf": "https://arxiv.org/pdf/2303.17709.pdf",
     "image": "images/raincloud.png"
@@ -342,7 +342,7 @@
     "venue": "CHI",
     "year": 2023,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethics"],
     "url": "https://vdl.sci.utah.edu/publications/2023_chi_troubling/",
     "pdf": "https://sci.utah.edu/~vdl/papers/2023_chi_troubling.pdf",
     "image": "images/care.png"
@@ -355,7 +355,7 @@
     "venue": "BELIV",
     "year": 2022,
     "type": "workshop",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "https://osf.io/nzpka/",
     "pdf": "https://arxiv.org/pdf/2208.11810.pdf",
     "image": "images/progress.png"
@@ -370,7 +370,7 @@
     "venue": "IEEE VIS Short Papers",
     "year": 2022,
     "type": "short",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "https://arxiv.org/abs/2207.07727",
     "pdf": "https://arxiv.org/pdf/2207.07727.pdf",
     "image": "images/oscar.png"
@@ -385,7 +385,7 @@
     "venue": "TVCG",
     "year": 2022,
     "type": "journal",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "https://arxiv.org/pdf/2301.04717.pdf",
     "pdf": "https://arxiv.org/pdf/2301.04717.pdf",
     "image": "images/bellcurves.png"
@@ -418,7 +418,7 @@
     "venue": "Behavior Research Methods",
     "year": 2021,
     "type": "journal",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
     "pdf": "https://link.springer.com/article/10.3758/s13428-020-01520-2",
     "image": "images/flexplot.png"
@@ -431,7 +431,7 @@
     "venue": "alt.VIS",
     "year": 2021,
     "type": "alt",
-    "tags": [],
+    "tags": ["rhetoric","deception"],
     "url": "https://arxiv.org/abs/2109.12975",
     "pdf": "https://arxiv.org/pdf/2109.12975.pdf",
     "image": "images/bullshit.png"
@@ -465,7 +465,7 @@
     "venue": "IEEE VIS",
     "year": 2021,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethnography"],
     "url": "https://arxiv.org/abs/2106.15005",
     "pdf": "https://arxiv.org/pdf/2106.15005.pdf",
     "image": "images/untidy.png"
@@ -484,7 +484,7 @@
     "venue": "CHI",
     "year": 2021,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "http://www.yunhaiwang.net/CHI2021/orientation/index.html",
     "pdf": "http://www.yunhaiwang.net/CHI2021/orientation/files/orientation-chi.pdf",
     "image": "images/data-driven-mark.png"
@@ -514,7 +514,7 @@
     "venue": "CHI",
     "year": 2021,
     "type": "conference",
-    "tags": [],
+    "tags": ["trust"],
     "url": "https://arxiv.org/abs/2101.04251",
     "pdf": "https://arxiv.org/pdf/2101.04251.pdf",
     "image": "images/recommendation-bias.png"
@@ -542,7 +542,7 @@
     "venue": "BELIV",
     "year": 2020,
     "type": "workshop",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "https://arxiv.org/abs/2008.11250",
     "pdf": "https://arxiv.org/pdf/2008.11250.pdf",
     "image": "images/heroic.png"
@@ -557,7 +557,7 @@
     "venue": "CHI",
     "year": 2020,
     "type": "conference",
-    "tags": [],
+    "tags": ["deception","trust"],
     "url": "https://github.com/tableau/Visualization-Linting/",
     "pdf": "https://arxiv.org/pdf/2001.02316.pdf",
     "image": "images/mirage.png"
@@ -572,7 +572,7 @@
     "venue": "CHI",
     "year": 2020,
     "type": "conference",
-    "tags": [],
+    "tags": ["deception"],
     "url": "https://osf.io/gz98h/",
     "pdf": "https://arxiv.org/pdf/1907.02035.pdf",
     "image": "images/truncation.png"
@@ -602,7 +602,7 @@
     "venue": "EuroVis",
     "year": 2020,
     "type": "conference",
-    "tags": [],
+    "tags": ["trust"],
     "url": "https://osf.io/jwbn2/",
     "pdf": "http://vis.csail.mit.edu/pubs/visualint.pdf",
     "image": "images/lint.png"
@@ -621,7 +621,7 @@
     "venue": "IEEE VIS",
     "year": 2019,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "https://www.tableau.com/research/publications/improving-robustness-scagnostics",
     "pdf": "https://visvar.github.io/pdf/wang2020scag.pdf",
     "image": "images/scagnostics.png"
@@ -636,7 +636,7 @@
     "venue": "EuroVis",
     "year": 2019,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "http://idl.cs.washington.edu/papers/animated-aggregate-operations",
     "pdf": "http://idl.cs.washington.edu/files/2019-AnimatedAggregates-EuroVis.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/animated-aggregate-operations.png"
@@ -649,7 +649,7 @@
     "venue": "CHI",
     "year": 2019,
     "type": "conference",
-    "tags": [],
+    "tags": ["ethics"],
     "url": "https://arxiv.org/abs/1811.07271",
     "pdf": "https://arxiv.org/pdf/1811.07271.pdf",
     "image": "images/ethics.png"
@@ -665,7 +665,7 @@
     "venue": "IEEE VIS",
     "year": 2018,
     "type": "conference",
-    "tags": [],
+    "tags": ["trust"],
     "url": "https://github.com/AlgebraicVis/SanityCheck",
     "pdf": "https://github.com/AlgebraicVis/SanityCheck/blob/master/InfoVis/preprint.pdf",
     "image": "images/sanitycheck.png"
@@ -682,7 +682,7 @@
     "venue": "IEEE VIS",
     "year": 2018,
     "type": "conference",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "http://visualization.ischool.uw.edu/~xiaoliq/uncertainty_vis_eval/",
     "pdf": "https://github.com/jhullman/uncertaintyVisEval/blob/master/uncertainty_vis_eval.pdf",
     "image": "images/uncertaintyeval.png"
@@ -712,7 +712,7 @@
     "venue": "alt.CHI",
     "year": 2018,
     "type": "alt",
-    "tags": [],
+    "tags": ["metascience"],
     "url": "https://github.com/mcorrell/ross-chernoff",
     "pdf": "https://github.com/mcorrell/ross-chernoff/blob/master/altCHI-preprint.pdf",
     "image": "images/ross.png"
@@ -727,7 +727,7 @@
     "venue": "CHI",
     "year": 2018,
     "type": "conference",
-    "tags": [],
+    "tags": ["uncertainty"],
     "url": "http://idl.cs.washington.edu/papers/uncertainty-palettes/",
     "pdf": "http://idl.cs.washington.edu/files/2018-UncertaintyPalettes-CHI.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/uncertainty-palettes.png"
@@ -741,7 +741,7 @@
     "venue": "DECISIVe",
     "year": 2017,
     "type": "workshop",
-    "tags": [],
+    "tags": ["deception"],
     "url": "http://idl.cs.washington.edu/papers/blackhatvis",
     "pdf": "http://idl.cs.washington.edu/files/2017-BlackHatVis-DECISIVe.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/blackhatvis.png"
@@ -755,7 +755,7 @@
     "venue": "CHI",
     "year": 2017,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "http://idl.cs.washington.edu/papers/regression-by-eye",
     "pdf": "http://idl.cs.washington.edu/files/2017-RegressionByEye-CHI.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/regression-by-eye.png"
@@ -769,7 +769,7 @@
     "venue": "IEEE VIS",
     "year": 2016,
     "type": "conference",
-    "tags": [],
+    "tags": ["statistics"],
     "url": "http://idl.cs.washington.edu/papers/surprise-maps",
     "pdf": "http://idl.cs.washington.edu/files/2017-SurpriseMaps-InfoVis.pdf",
     "image": "http://idl.cs.washington.edu/static/images/thumbs/surprise-maps.png"
