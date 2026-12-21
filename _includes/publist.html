@@ -8,7 +8,8 @@
     venue="CHI"         only papers whose "venue" matches exactly
     limit=5             at most this many papers (newest first)
     years=false         don't split the list into year headings
-    filters=true        show search box and filter buttons above the list
+    filters=true        show search box and topic (tag) buttons above the list
+    types=true          with filters=true, also show paper-type buttons (off by default)
 
   Examples:
     include publist.html filters=true
@@ -27,15 +28,17 @@
 {%- if include.filters %}
 <div class="pub-filters" data-pub-filters hidden>
   <input type="search" class="pub-search" placeholder="Search titles, authors, venues…" aria-label="Search publications" data-filter-search />
+  {%- if include.types %}
   <div class="pub-filter-row" role="group" aria-label="Filter by type">
-    <!---<button type="button" class="active" data-filter="type" data-value="">All <span class="count">{{ papers | size }}</span></button>
+    <button type="button" class="active" data-filter="type" data-value="">All <span class="count">{{ papers | size }}</span></button>
     {%- for t in site.data.paper_types -%}
     {%- assign n = papers | where: "type", t.id | size -%}
-    {%- if n > 0 %}--->
+    {%- if n > 0 %}
     <button type="button" data-filter="type" data-value="{{ t.id }}">{{ t.label }} <span class="count">{{ n }}</span></button>
     {%- endif -%}
     {%- endfor %}
   </div>
+  {%- endif %}
   <div class="pub-filter-row" role="group" aria-label="Filter by topic" data-tag-row hidden></div>
   <p class="pub-status" aria-live="polite" data-filter-status></p>
 </div>

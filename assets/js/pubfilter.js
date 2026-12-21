@@ -74,7 +74,8 @@
 
   function readUrl() {
     var params = new URLSearchParams(window.location.search);
-    state.type = params.get('type') || '';
+    // Ignore ?type= when the type buttons are turned off, so nothing gets hidden invisibly.
+    state.type = panel.querySelector('[data-filter="type"]') ? (params.get('type') || '') : '';
     state.tag = params.get('tag') || '';
     state.q = params.get('q') || '';
     search.value = state.q;

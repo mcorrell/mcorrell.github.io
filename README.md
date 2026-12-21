@@ -2,6 +2,8 @@
 
 Currently running at [https://correll.io/](https://correll.io/)
 
+A [Jekyll](https://jekyllrb.com/) site that GitHub Pages builds automatically; no PHP and no build step on your side.
+
 ## Layout
 
 | Path | What it is |
@@ -49,15 +51,15 @@ The output looks like: **Title** (PDF icon) / authors / `Venue Year (status)`.
 ## Showing a filtered list on any page
 
 ```liquid
-{% include publist.html filters=true %}              <!-- everything, with search + filter buttons -->
+{% include publist.html filters=true %}              <!-- everything, with search + topic buttons -->
 {% include publist.html tag="ethics" years=false %}  <!-- only papers tagged "ethics" -->
 {% include publist.html type="journal" %}            <!-- only journal papers -->
 {% include publist.html limit=5 years=false %}       <!-- five most recent -->
 ```
 
-Parameters (all optional): `type`, `tag`, `year`, `venue`, `limit`, `years=false` (no year headings), `filters=true`.
+Parameters (all optional): `type`, `tag`, `year`, `venue`, `limit`, `years=false` (no year headings), `filters=true` (search box and topic buttons), `types=true` (also show paper-type buttons; off by default).
 
-On the publications page, the filter buttons come from `paper_types.yml`, and topic buttons appear automatically once papers have `tags`. Filters are reflected in the URL, so a filtered view can be linked, for example `publications.html?type=journal` or `publications.html?tag=ethics&q=uncertainty`.
+Topic buttons appear automatically once papers have `tags`. With `types=true`, type buttons are added, built from `paper_types.yml`. Filters are reflected in the URL, so a filtered view can be linked, for example `publications.html?tag=ethics&q=uncertainty`.
 
 ## Previewing locally
 
