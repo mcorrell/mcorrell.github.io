@@ -485,8 +485,8 @@
     "year": 2021,
     "type": "conference",
     "tags": ["visual statistics"],
-    "url": "http://www.yunhaiwang.net/CHI2021/orientation/index.html",
-    "pdf": "http://www.yunhaiwang.net/CHI2021/orientation/files/orientation-chi.pdf",
+    "url": "https://www.yunhaiwang.net/CHI2021/orientation/index.html",
+    "pdf": "https://www.yunhaiwang.net/CHI2021/orientation/files/orientation-chi.pdf",
     "image": "images/data-driven-mark.png"
   },
   {
@@ -588,7 +588,7 @@
     "year": 2020,
     "type": "alt",
     "tags": [],
-    "url": "http://vis-tarot.github.io/",
+    "url": "https://vis-tarot.github.io/",
     "pdf": "https://www.tableau.com/sites/default/files/2023-01/altchi-tarot-cameraready.pdf",
     "image": "images/tarot.png"
   },
@@ -604,7 +604,7 @@
     "type": "conference",
     "tags": ["trust"],
     "url": "https://osf.io/jwbn2/",
-    "pdf": "http://vis.csail.mit.edu/pubs/visualint.pdf",
+    "pdf": "https://vis.csail.mit.edu/pubs/visualint.pdf",
     "image": "images/lint.png"
   },
   {
@@ -637,9 +637,9 @@
     "year": 2019,
     "type": "conference",
     "tags": ["visual statistics"],
-    "url": "http://idl.cs.washington.edu/papers/animated-aggregate-operations",
-    "pdf": "http://idl.cs.washington.edu/files/2019-AnimatedAggregates-EuroVis.pdf",
-    "image": "http://idl.cs.washington.edu/static/images/thumbs/animated-aggregate-operations.png"
+    "url": "https://idl.uw.edu/papers/animated-aggregate-operations",
+    "pdf": "https://idl.cs.washington.edu/files/2019-AnimatedAggregates-EuroVis.pdf",
+    "image": "https://idl.cs.washington.edu/static/images/thumbs/animated-aggregate-operations.png"
   },
   {
     "title": "Ethical Dimensions of Visualization Research",
@@ -683,7 +683,7 @@
     "year": 2018,
     "type": "conference",
     "tags": ["uncertainty"],
-    "url": "http://visualization.ischool.uw.edu/~xiaoliq/uncertainty_vis_eval/",
+    "url": "https://github.com/jhullman/uncertaintyviseval",
     "pdf": "https://github.com/jhullman/uncertaintyVisEval/blob/master/uncertainty_vis_eval.pdf",
     "image": "images/uncertaintyeval.png"
   },
@@ -728,9 +728,9 @@
     "year": 2018,
     "type": "conference",
     "tags": ["uncertainty"],
-    "url": "http://idl.cs.washington.edu/papers/uncertainty-palettes/",
-    "pdf": "http://idl.cs.washington.edu/files/2018-UncertaintyPalettes-CHI.pdf",
-    "image": "http://idl.cs.washington.edu/static/images/thumbs/uncertainty-palettes.png"
+    "url": "https://idl.uw.edu/papers/uncertainty-palettes",
+    "pdf": "https://idl.cs.washington.edu/files/2018-UncertaintyPalettes-CHI.pdf",
+    "image": "https://idl.cs.washington.edu/static/images/thumbs/uncertainty-palettes.png"
   },
   {
     "title": "Black Hat Visualization",
@@ -742,9 +742,9 @@
     "year": 2017,
     "type": "workshop",
     "tags": ["deception"],
-    "url": "http://idl.cs.washington.edu/papers/blackhatvis",
-    "pdf": "http://idl.cs.washington.edu/files/2017-BlackHatVis-DECISIVe.pdf",
-    "image": "http://idl.cs.washington.edu/static/images/thumbs/blackhatvis.png"
+    "url": "https://idl.uw.edu/papers/blackhatvis",
+    "pdf": "https://idl.cs.washington.edu/files/2017-BlackHatVis-DECISIVe.pdf",
+    "image": "https://idl.cs.washington.edu/static/images/thumbs/blackhatvis.png"
   },
   {
     "title": "Regression by Eye: Estimating Trends in Bivariate Visualizations",
@@ -756,9 +756,9 @@
     "year": 2017,
     "type": "conference",
     "tags": ["visual statistics","time series"],
-    "url": "http://idl.cs.washington.edu/papers/regression-by-eye",
-    "pdf": "http://idl.cs.washington.edu/files/2017-RegressionByEye-CHI.pdf",
-    "image": "http://idl.cs.washington.edu/static/images/thumbs/regression-by-eye.png"
+    "url": "https://idl.uw.edu/papers/regression-by-eye",
+    "pdf": "https://idl.cs.washington.edu/files/2017-RegressionByEye-CHI.pdf",
+    "image": "https://idl.cs.washington.edu/static/images/thumbs/regression-by-eye.png"
   },
   {
     "title": "Surprise! Bayesian Weighting for De-Biasing Thematic Maps",
@@ -770,9 +770,9 @@
     "year": 2016,
     "type": "conference",
     "tags": ["visual statistics"],
-    "url": "http://idl.cs.washington.edu/papers/surprise-maps",
-    "pdf": "http://idl.cs.washington.edu/files/2017-SurpriseMaps-InfoVis.pdf",
-    "image": "http://idl.cs.washington.edu/static/images/thumbs/surprise-maps.png"
+    "url": "https://idl.uw.edu/papers/surprise-maps",
+    "pdf": "https://idl.cs.washington.edu/files/2017-SurpriseMaps-InfoVis.pdf",
+    "image": "https://idl.cs.washington.edu/static/images/thumbs/surprise-maps.png"
   },
   {
     "title": "The Semantics of Sketch: A Visual Query System for Time Series Data",
@@ -784,9 +784,9 @@
     "year": 2016,
     "type": "conference",
     "tags": ["time series"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2016/CG16/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2016/CG16/VAST2016.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2016/CG16/sketch.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2016/CG16/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2016/CG16/VAST2016.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2016/CG16/sketch.png"
   },
   {
     "title": "Visualizing Co-occurrence of Events in Populations of Viral Genome Sequences",
@@ -801,9 +801,9 @@
     "year": 2016,
     "type": "conference",
     "tags": ["genomics","domain study"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/co-occurrence-eurovis2016.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2016/SCDOG16/cooccurviewer.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2016/SCDOG16/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2016/SCDOG16/co-occurrence-eurovis2016.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2016/SCDOG16/cooccurviewer.png"
   },
   {
     "title": "Implicit Uncertainty Visualization: Aligning Perception and Statistics",
@@ -815,9 +815,9 @@
     "year": 2015,
     "type": "workshop",
     "tags": ["uncertainty","visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2015/CG15/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu_submitted.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2015/CG15/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu_submitted.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2015/CG15/vdmu.png"
   },
   {
     "title": "Improving Visual Statistics",
@@ -828,9 +828,9 @@
     "year": 2015,
     "type": "thesis",
     "tags": ["visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/dissertation.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2015/Cor15/Preview.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2015/Cor15/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2015/Cor15/dissertation.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2015/Cor15/Preview.png"
   },
   {
     "title": "LayerCake: a tool for the visual comparison of viral deep sequencing data",
@@ -845,8 +845,8 @@
     "year": 2015,
     "type": "journal",
     "tags": ["genomics","domain study"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/",
-    "image": "http://graphics.cs.wisc.edu/Papers/2015/CBSOG15/SHFV.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2015/CBSOG15/",
+    "image": "https://graphics.cs.wisc.edu/Papers/2015/CBSOG15/SHFV.png"
   },
   {
     "title": "Bad for Data, Good for the Brain : Knowledge-First Axioms For Visualization Design",
@@ -858,8 +858,8 @@
     "year": 2014,
     "type": "workshop",
     "tags": ["visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/",
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/CG14a/flys.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/CG14a/",
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/CG14a/flys.png"
   },
   {
     "title": "Ensemble Processing of Color and Shape: Beyond Mean Judgments",
@@ -873,15 +873,15 @@
     "year": 2014,
     "type": "journal",
     "tags": ["visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/beyond_mean_judgments.pdf",
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/ACGF14/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2014/ACGF14/beyond_mean_judgments.pdf",
     "extra_links": [
       {
         "label": "pdf",
-        "url": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.pdf"
+        "url": "https://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.pdf"
       }
     ],
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.png"
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/ACGF14/visAggFigureDraft.png"
   },
   {
     "title": "Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error",
@@ -893,15 +893,9 @@
     "year": 2014,
     "type": "conference",
     "tags": ["uncertainty"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Error Bars Considered Harmful Exploring Alternate Encodings for Mean and Error.pdf",
-    "extra_links": [
-      {
-        "label": "pdf",
-        "url": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Preprint.pdf"
-      }
-    ],
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/CG14/Examples.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/CG14/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2014/CG14/Preprint.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/CG14/Examples.png"
   },
   {
     "title": "High Genetic Diversity and Adaptive Potential of Two Simian Hemorrhagic Fever Viruses in a Wild Primate Population",
@@ -929,8 +923,8 @@
     "year": 2014,
     "type": "journal",
     "tags": ["genomics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/",
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/journal.pone.0090714.g004.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/",
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/BLWSDBNCGHTWCKHFGO14/journal.pone.0090714.g004.png"
   },
   {
     "title": "Navigating Reductionism and Holism in Evaluation",
@@ -945,9 +939,9 @@
     "year": 2014,
     "type": "workshop",
     "tags": ["metascience"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/24-correll.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/CAASG14/puzzle.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/CAASG14/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2014/CAASG14/24-correll.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/CAASG14/puzzle.png"
   },
   {
     "title": "Task-Driven Evaluation of Aggregation in Time Series Visualization",
@@ -960,9 +954,9 @@
     "year": 2014,
     "type": "conference",
     "tags": ["time series","visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/affordances-preprint.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2014/ACG14/AllConditions.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2014/ACG14/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2014/ACG14/affordances-preprint.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2014/ACG14/AllConditions.png"
   },
   {
     "title": "Error Bars Considered Harmful",
@@ -974,15 +968,15 @@
     "year": 2013,
     "type": "poster",
     "tags": ["uncertainty"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2013/CG13/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CG13/13-Correll-InfoVis-ErrorBars.pdf",
+    "url": "https://graphics.cs.wisc.edu/Papers/2013/CG13/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2013/CG13/13-Correll-InfoVis-ErrorBars.pdf",
     "extra_links": [
       {
         "label": "pdf",
-        "url": "http://graphics.cs.wisc.edu/Papers/2013/CG13/paper153.pdf"
+        "url": "https://graphics.cs.wisc.edu/Papers/2013/CG13/paper153.pdf"
       }
     ],
-    "image": "http://graphics.cs.wisc.edu/Papers/2013/CG13/Normal.png"
+    "image": "https://graphics.cs.wisc.edu/Papers/2013/CG13/Normal.png"
   },
   {
     "title": "Perception of Average Value in Multiclass Scatterplots",
@@ -996,9 +990,9 @@
     "year": 2013,
     "type": "conference",
     "tags": ["visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/scatter-preprint.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2013/GCNF13/practice.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2013/GCNF13/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2013/GCNF13/scatter-preprint.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2013/GCNF13/practice.png"
   },
   {
     "title": "Quantity Estimation in Visualizations of Tagged Text",
@@ -1011,9 +1005,9 @@
     "year": 2013,
     "type": "conference",
     "tags": ["text visualization","visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/chi2013.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2013/CAG13/exp5_none.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2013/CAG13/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2013/CAG13/chi2013.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2013/CAG13/exp5_none.png"
   },
   {
     "title": "Comparing Averages in Time Series Data",
@@ -1027,15 +1021,15 @@
     "year": 2012,
     "type": "conference",
     "tags": ["time series","visual statistics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/chi3.pdf",
+    "url": "https://graphics.cs.wisc.edu/Papers/2012/CAFG12/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2012/CAFG12/chi3.pdf",
     "extra_links": [
       {
         "label": "pdf",
-        "url": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/Comparing Averages in Time Series Data.pdf"
+        "url": "https://graphics.cs.wisc.edu/Papers/2012/CAFG12/Comparing Averages in Time Series Data.pdf"
       }
     ],
-    "image": "http://graphics.cs.wisc.edu/Papers/2012/CAFG12/conditions.png"
+    "image": "https://graphics.cs.wisc.edu/Papers/2012/CAFG12/conditions.png"
   },
   {
     "title": "Conditional CD8+ T Cell Escape during Acute Simian Immunodeficiency Virus Infection",
@@ -1057,8 +1051,8 @@
     "year": 2012,
     "type": "journal",
     "tags": ["genomics"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/",
-    "image": "http://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/graphs.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/",
+    "image": "https://graphics.cs.wisc.edu/Papers/2012/OBWCBGCGHPFO12/graphs.png"
   },
   {
     "title": "What Shakespeare Taught Us About Text Visualization",
@@ -1070,9 +1064,9 @@
     "year": 2012,
     "type": "workshop",
     "tags": ["digital humanities","text visualization"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2012/CG12/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2012/CG12/final.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2012/CG12/shake.gif"
+    "url": "https://graphics.cs.wisc.edu/Papers/2012/CG12/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2012/CG12/final.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2012/CG12/shake.gif"
   },
   {
     "title": "Exploring Collections of Tagged Text for Literary Scholarship",
@@ -1085,9 +1079,9 @@
     "year": 2011,
     "type": "conference",
     "tags": ["digital humanities","text visualization","domain study"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/paper.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2011/CWG11a/masquecs.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2011/CWG11a/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2011/CWG11a/paper.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2011/CWG11a/masquecs.png"
   },
   {
     "title": "Visualizing Virus Population Variability From Next Generation Sequencing Data",
@@ -1101,9 +1095,9 @@
     "year": 2011,
     "type": "conference",
     "tags": ["genomics","domain study"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/paper144.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2011/CGOG11/layercake.PNG"
+    "url": "https://graphics.cs.wisc.edu/Papers/2011/CGOG11/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2011/CGOG11/paper144.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2011/CGOG11/layercake.PNG"
   },
   {
     "title": "Poster: Understanding Tagged Text",
@@ -1115,8 +1109,8 @@
     "year": 2010,
     "type": "poster",
     "tags": ["digital humanities","text visualization"],
-    "url": "http://graphics.cs.wisc.edu/Papers/2010/CG10/",
-    "pdf": "http://graphics.cs.wisc.edu/Papers/2010/CG10/paper.pdf",
-    "image": "http://graphics.cs.wisc.edu/Papers/2010/CG10/shakespearelikeloveslabourslost.png"
+    "url": "https://graphics.cs.wisc.edu/Papers/2010/CG10/",
+    "pdf": "https://graphics.cs.wisc.edu/Papers/2010/CG10/paper.pdf",
+    "image": "https://graphics.cs.wisc.edu/Papers/2010/CG10/shakespearelikeloveslabourslost.png"
   }
 ]
